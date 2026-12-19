@@ -1,0 +1,29 @@
+{
+  "name": "ai-crm-by-makebox",
+  "version": "0.1.0",
+  "description": "Work with an authorized CRM location through MakeBox MCP.",
+  "author": {
+    "name": "MakeBox AI"
+  },
+  "displayName": "AI CRM by MakeBox",
+  "homepage": "https://makebox.ai/crm-platform#ai-crm",
+  "repository": "https://github.com/russol07/makebox-gohighlevel-plugin",
+  "privacyPolicyUrl": "https://mcp.makebox.ai/account/privacy-ghl.html",
+  "supportUrl": "https://mcp.makebox.ai/account/support-ghl.html",
+  "termsOfServiceUrl": "https://mcp.makebox.ai/account/terms-ghl.html",
+  "documentationUrl": "https://mcp.makebox.ai/account/support-ghl.html",
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "AI CRM",
+    "CRM",
+    "GoHighLevel",
+    "LeadConnector",
+    "MCP",
+    "contacts",
+    "calendar",
+    "appointments",
+    "sales",
+    "conversations",
+    "automation"
+  ]
+}
