@@ -12,7 +12,7 @@
   "supportUrl": "https://mcp.makebox.ai/account/support-ghl.html",
   "termsOfServiceUrl": "https://mcp.makebox.ai/account/terms-ghl.html",
   "documentationUrl": "https://mcp.makebox.ai/account/support-ghl.html",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "AI CRM",
     "CRM",
