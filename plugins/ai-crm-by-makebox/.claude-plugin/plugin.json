@@ -1,6 +1,6 @@
 {
   "name": "ai-crm-by-makebox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work with an authorized CRM location through MakeBox MCP.",
   "author": {
     "name": "MakeBox AI"
