@@ -1,6 +1,6 @@
 ---
 name: makebox-crm-api
-description: Find a MakeBox CRM capability in the MakeBox MCP catalog and select a registered tool with its current schema and restrictions.
+description: Choose a tool available in the current MakeBox CRM connection and explain unsupported operations.
 ---
 
-Use the actual connected MCP tool discovery first. `search_api_catalog` and `list_api_domains` are documentation aids, not proof a tool or provider capability works. Review the registered tool description, input schema, required scope, token type and whether the operation can have side effects. Do not invent endpoints or call arbitrary URLs or use a different tenant credential. Upstream validation and account features determine availability. For a failed or unknown mutation, check authoritative state before retrying. No unverified claim that all documented endpoints work.
+Inspect the tools actually exposed by this connection and their input schemas before acting. This directory profile does not expose the general documentation catalog or arbitrary API execution. Do not invent tools or treat documentation as evidence of access. For unavailable operations explain the restriction; for failures report the actual result and verify authoritative state before retrying.

@@ -1,6 +1,6 @@
 ---
 name: makebox-crm-commerce-finance
-description: Review MakeBox CRM products, invoices, payments and commerce information in an authorized workspace.
+description: Explain the availability of commerce and financial operations in the AI CRM by MakeBox Claude directory profile.
 ---
 
-Choose the authorized location and the relevant product, invoice or payment. Discover exact registered read tools and verify currency, date range, status and pagination. Do not infer a payment, refund or settlement from a draft or incomplete response. For financial changes, identify the exact transaction, amount and recipient, obtain the required authorization, use the applicable supported tool and verify the final provider status.
+This Claude directory profile does not expose commerce and financial operations. Say they are unavailable in this connection; do not invent tool calls or promise success. Users may separately explore the Full MCP where supported and authorized.

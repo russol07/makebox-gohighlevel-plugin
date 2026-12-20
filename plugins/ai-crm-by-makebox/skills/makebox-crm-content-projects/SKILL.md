@@ -1,6 +1,6 @@
 ---
 name: makebox-crm-content-projects
-description: Find and review available MakeBox CRM sites, content, courses, projects and related resources.
+description: Explain the availability of sites, content, courses and projects operations in the AI CRM by MakeBox Claude directory profile.
 ---
 
-Identify the selected location and the relevant site, course or project. Discover the relevant registered tool and current schema; verify returned IDs, pagination and status. Different accounts may not have a feature or scope. For supported changes, verify the target and exact user authorization, then read back the outcome; do not claim an action succeeded without evidence.
+This Claude directory profile does not expose sites, content, courses and projects operations. Say they are unavailable in this connection; do not invent tool calls or promise success. Users may separately explore the Full MCP where supported and authorized.

@@ -2,7 +2,7 @@
   "mcpServers": {
     "makebox-crm": {
       "type": "streamable-http",
-      "url": "https://mcp.makebox.ai/ghl/mcp"
+      "url": "https://mcp.makebox.ai/ghl/claude/mcp"
     }
   }
 }
