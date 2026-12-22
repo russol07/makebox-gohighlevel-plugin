@@ -9,11 +9,7 @@ Look for tools of the `makebox-ghl` server. If there are none, the person has in
 
 1. What they get: "I can work with your GoHighLevel right here: find contacts, read and answer conversations and SMS, book appointments, move deals and check workflows."
 2. The one step to begin: sign in. Claude app: Customize → Connectors → makebox-ghl → Connect. Claude Code: type `/mcp`, choose makebox-ghl, then Authenticate. Codex: Settings → Plugins → MCPs → makebox-ghl → Authenticate. Signing in is free and needs no card.
-3. What comes next: a plan and their location.
-   - One location: 19 USD/month.
-   - A whole agency and its locations: 29 USD/month.
-   - Each extra team member: 9 USD/month. Tax may be added.
-   - Choose a plan at https://mcp.makebox.ai/account/#plans
+3. What comes next: they connect their location in their MakeBox account, https://mcp.makebox.ai/account/. The account page explains the plans. Do not quote prices from memory: if the person asks, give that link.
 
 Then still help with the request as far as possible without the CRM, for example draft the SMS or plan the pipeline, and say that saving or sending it needs the sign-in. Never invent CRM data.
 
