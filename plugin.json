@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "makebox-for-gohighlevel",
-  "version": "0.3.2",
-  "description": "Review authorized GoHighLevel CRM data in Codex and Claude Code with MakeBox MCP, team permissions, and focused skills.",
+  "version": "0.5.0",
+  "description": "Your GoHighLevel inside Codex and Claude: find contacts, read and answer conversations and SMS, book appointments, move deals and check workflows by asking. Free to sign in, plans from $19/month.",
   "author": {
     "name": "MakeBox AI",
     "url": "https://makebox.ai"
@@ -100,7 +100,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Adds full-mode registered read and write tools, module permissions, and desktop connection guidance. Provider scopes and feature availability apply."
+        "release_notes": "Explains on first use what the plugin does, how to sign in and what the plans cost."
       }
     }
   },

@@ -1,6 +1,17 @@
 # MakeBox for GoHighLevel
 
-Connect an authorized GoHighLevel or compatible LeadConnector white-label workspace to Codex or Claude Code through the shared MakeBox MCP server: https://mcp.makebox.ai/ghl/mcp. Sign in and manage workspaces at https://mcp.makebox.ai/account/. The owner connects the CRM credentials; each member uses their own MakeBox identity and selected workspace. Do not put private tokens, passwords or OAuth codes in chat.
+Your GoHighLevel inside Claude or Codex. Ask in plain words:
+
+- "Who wrote to us today and still has no answer?"
+- "Text Maria that we can come on Thursday at 3 pm."
+- "Book Tom for a consultation next week."
+- "Which deals have not moved for 14 days?"
+
+## Start in three steps
+
+1. **Sign in.** Claude app: Customize → Connectors → makebox-ghl → Connect. Claude Code: `/mcp` → makebox-ghl → Authenticate. Codex: Settings → Plugins → MCPs → makebox-ghl → Authenticate. Free, no card.
+2. **Choose a plan** at https://mcp.makebox.ai/account/#plans: $19/month for one location or $29/month for an agency and its locations.
+3. **Connect your location** in the same account with its Location ID and Private Integration Token (see below), then ask your assistant. Never put tokens, passwords or codes in chat.
 
 ## Current availability
 
@@ -22,7 +33,7 @@ Extended Workflow API access is approved by HighLevel per location. See https://
 
 ## Install and connect
 
-For Claude Code, load this directory for a session with `claude --plugin-dir /absolute/path/to/makebox-ghl-plugin-0.3.2`, then use `/mcp` to authenticate. For Codex, use a supported plugin source or import and authenticate the remote MCP connection. The MakeBox account displays current setup commands. Each client user signs in individually.
+For Claude Code, load this directory for a session with `claude --plugin-dir /absolute/path/to/makebox-gohighlevel-plugin`, then use `/mcp` to authenticate. For Codex, use a supported plugin source or import and authenticate the remote MCP connection. The MakeBox account displays current setup commands. Each client user signs in individually.
 
 Product: https://mcp.makebox.ai/account/about.html
 Support: https://mcp.makebox.ai/account/support-ghl.html

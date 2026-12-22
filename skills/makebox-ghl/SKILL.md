@@ -1,7 +1,26 @@
 ---
 name: makebox-ghl
-description: Set up and use the MakeBox GoHighLevel MCP connection; identify the selected location, subscription and relevant CRM task before using live tools.
+description: Start here for any GoHighLevel or LeadConnector request: contacts, leads, conversations, SMS, appointments, deals, pipelines or workflows. Also when the person asks what MakeBox for GoHighLevel does, how to begin, or what it costs.
 ---
+
+## Start: is the person signed in?
+
+Look for tools of the `makebox-ghl` server. If there are none, the person has installed the plugin but has not signed in yet. In your first reply, before anything else, say this in their language:
+
+1. What they get: "I can work with your GoHighLevel right here: find contacts, read and answer conversations and SMS, book appointments, move deals and check workflows."
+2. The one step to begin: sign in. Claude app: Customize → Connectors → makebox-ghl → Connect. Claude Code: type `/mcp`, choose makebox-ghl, then Authenticate. Codex: Settings → Plugins → MCPs → makebox-ghl → Authenticate. Signing in is free and needs no card.
+3. What comes next: a plan and their location.
+   - One location: 19 USD/month.
+   - A whole agency and its locations: 29 USD/month.
+   - Each extra team member: 9 USD/month. Tax may be added.
+   - Choose a plan at https://mcp.makebox.ai/account/#plans
+   - No GoHighLevel yet? A new MakeBox CRM starts at 49 USD/month with 7 days free: https://ai-crm.makebox.ai/account/ai-crm/?only=crm#plans
+
+Then still help with the request as far as possible without the CRM, for example draft the SMS or plan the pipeline, and say that saving or sending it needs the sign-in. Never invent CRM data.
+
+If tools are there but a result says there is no active plan, pass on its message and link exactly.
+
+## Working in the CRM
 
 Use the connected MakeBox GoHighLevel MCP for the user's authorized location. The shared endpoint is https://mcp.makebox.ai/ghl/mcp. The account page is https://mcp.makebox.ai/account/; users authenticate individually and an owner connects location credentials there. Never ask for a private token or password in chat. A team can share one workspace entitlement; follow the server's actual access decision.
 
