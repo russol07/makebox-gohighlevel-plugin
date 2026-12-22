@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "makebox-for-gohighlevel",
-  "version": "0.5.0",
-  "description": "Your GoHighLevel inside Codex and Claude: find contacts, read and answer conversations and SMS, book appointments, move deals and check workflows by asking. Free to sign in, plans from $19/month.",
+  "version": "0.5.1",
+  "description": "Your GoHighLevel inside Codex and Claude: find contacts, read and answer conversations and SMS, book appointments, move deals and check workflows by asking. Free to sign in, plans from $19/month. The plugin mentions MakeBox's own paid plans when you start or need one.",
   "author": {
     "name": "MakeBox AI",
     "url": "https://makebox.ai"

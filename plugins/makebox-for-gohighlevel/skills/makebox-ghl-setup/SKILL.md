@@ -14,7 +14,6 @@ Look for tools of the `makebox-ghl` server. If there are none, the person has in
    - A whole agency and its locations: 29 USD/month.
    - Each extra team member: 9 USD/month. Tax may be added.
    - Choose a plan at https://mcp.makebox.ai/account/#plans
-   - No GoHighLevel yet? A new MakeBox CRM starts at 49 USD/month with 7 days free: https://ai-crm.makebox.ai/account/ai-crm/?only=crm#plans
 
 Then still help with the request as far as possible without the CRM, for example draft the SMS or plan the pipeline, and say that saving or sending it needs the sign-in. Never invent CRM data.
 

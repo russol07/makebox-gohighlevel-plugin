@@ -19,6 +19,8 @@ The hosted connector exposes registered read and write operations according to s
 
 ## Plans
 
+**This plugin mentions our own paid plans.** MakeBox is a paid service. When you ask how to start, or when a request needs a plan you do not have, the assistant tells you what the MakeBox plans cost and links to them. This is information about our own product. It is not added to answers when your plan is active.
+
 Location: $19/month for one location and owner. Agency: $29/month for one agency and its locations. Additional team member: $9/month per workspace, paid by the organization or that member. Applicable tax is added. Pricing and terms: https://mcp.makebox.ai/account/about.html#pricing and https://mcp.makebox.ai/account/terms-ghl.html.
 
 ## Connect a location
