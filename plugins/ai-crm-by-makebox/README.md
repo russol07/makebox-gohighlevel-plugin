@@ -1,24 +1,22 @@
 # AI CRM by MakeBox
 
-Manage an authorized CRM location with your AI assistant. This Claude directory profile supports contacts and notes, conversations and messages, calendars and appointments, sales pipelines and opportunities, and read-only workflow inspection. Ask to open the visual workspace in clients that support MCP Apps.
+Your CRM inside Claude. Ask in plain words:
 
-## Get started
+- "Who wrote to us today and still has no answer?"
+- "Find Maria Lopez and show our last messages."
+- "Book Tom for Thursday at 3 pm."
+- "Move the roof repair deal to Won."
 
-1. Sign in or create an account at https://mcp.makebox.ai/account/ and choose the MCP subscription that fits your locations.
-2. Connect an existing authorized MakeBox CRM, GoHighLevel, LeadConnector or compatible white-label location. The location owner enters the location ID and private integration token in the secure account page. Never paste the token into chat.
-3. Connect your assistant using the instructions in the account. Select the correct workspace and location and ask the assistant to confirm the connection.
+## Start in three steps
 
-Need a new CRM location? Explore MakeBox CRM plans at https://makebox.ai/crm-platform. CRM and MCP are separate subscriptions; an existing compatible location does not require a new MakeBox CRM subscription.
+1. **Sign in.** Claude app: Customize → Connectors → makebox-crm → Connect. Claude Code: `/mcp` → makebox-crm → Authenticate. Free, no card.
+2. **Choose a plan** at https://ai-crm.makebox.ai/account/ai-crm/#plans
+   - You already use GoHighLevel or MakeBox CRM: AI connector, $19/month for one location.
+   - You need a CRM: from $49/month, first 7 days free, card required. Add the connector in the same cart.
+3. **Ask Claude** about your contacts, conversations, calendar or deals.
 
-## What you can do
+## What it does
 
-- Find and manage contacts and conversations within the permissions granted to you.
-- Review calendars, appointments, sales pipelines and opportunities.
-- Inspect available workflows where enabled by the provider.
+Contacts and notes, conversations and messages, calendars and appointments, pipelines and deals. Workflows can be viewed, not edited. Marketing, payments and website tools are not included. What you can see and change depends on your plan, your CRM permissions and your role in the team.
 
-This directory profile does not expose marketing, AI-agent, task, financial, application-building, or workflow-writing tools. Do not promise those operations. The listed restrictions apply to this plugin.
-- Invite team members to the MCP workspace and configure module access in the account.
-
-Availability depends on the assistant, subscription, location, user permissions, provider features and token scopes. Some workflow operations require additional provider approval. AI output and changes should be reviewed before they are relied on or applied.
-
-Support: https://mcp.makebox.ai/account/support-ghl.html. MakeBox is an independent integration and is not endorsed by HighLevel.
+Help: sales@makebox.ai. MakeBox is independent and is not endorsed by HighLevel.

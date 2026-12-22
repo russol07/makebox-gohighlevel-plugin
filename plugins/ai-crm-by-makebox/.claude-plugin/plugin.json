@@ -1,17 +1,17 @@
 {
   "name": "ai-crm-by-makebox",
-  "version": "0.1.1",
-  "description": "Work with an authorized CRM location through MakeBox MCP.",
+  "version": "0.2.0",
+  "description": "Your CRM inside Claude: find contacts, read and answer conversations, book appointments and move deals by asking. Works with GoHighLevel, or start a new MakeBox CRM with 7 days free.",
   "author": {
     "name": "MakeBox AI"
   },
   "displayName": "AI CRM by MakeBox",
-  "homepage": "https://makebox.ai/crm-platform#ai-crm",
+  "homepage": "https://ai-crm.makebox.ai/account/ai-crm/",
   "repository": "https://github.com/russol07/makebox-gohighlevel-plugin",
-  "privacyPolicyUrl": "https://mcp.makebox.ai/account/privacy-ghl.html",
+  "privacyPolicyUrl": "https://ai-crm.makebox.ai/account/ai-crm/privacy.html",
   "supportUrl": "https://mcp.makebox.ai/account/support-ghl.html",
-  "termsOfServiceUrl": "https://mcp.makebox.ai/account/terms-ghl.html",
-  "documentationUrl": "https://mcp.makebox.ai/account/support-ghl.html",
+  "termsOfServiceUrl": "https://ai-crm.makebox.ai/account/ai-crm/terms.html",
+  "documentationUrl": "https://ai-crm.makebox.ai/account/ai-crm/",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "AI CRM",

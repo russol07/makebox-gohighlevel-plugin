@@ -1,12 +1,32 @@
 ---
 name: ai-crm-setup
-description: Guide a user through connecting an existing compatible CRM location to MakeBox MCP or finding a separately sold MakeBox CRM plan.
+description: Sign in, choose a plan, connect a CRM location or get a new CRM for AI CRM by MakeBox. Use when the person asks how to start, connect, pay, or why the tools are missing.
 ---
 
-Ask whether the user wants a CRM, an MCP connector, or both. MakeBox CRM can be purchased and used without MCP. MCP can be purchased without MakeBox CRM and connected to an existing authorized compatible location. MCP needs a compatible location to perform CRM operations; its subscription alone does not create one. Existing customers can use the MakeBox MCP account at https://mcp.makebox.ai/account/. CRM and MCP subscriptions are independent. For current pricing, rely on the account's verified plan page rather than guessing.
+## Start: is the person signed in?
 
-The location owner finds the Location ID in the location's Settings > Business Profile and creates a location-level token in Settings > Private Integrations, selecting permissions appropriate to the user's needs. They enter both in the secure MakeBox account, never in chat. A team member can join an authorized workspace without sharing its token. The MCP server checks the selected workspace, access and subscription. After connecting, use the client's supported connection flow and verify with get_location_summary where available.
+Look for tools of the `makebox-crm` server. If there are none, the person has installed the plugin but has not signed in yet. In your first reply, before anything else, say this in their language:
 
-If the user does not have a location, explain that MakeBox CRM is a separate subscription. The MakeBox MCP account plans page at https://mcp.makebox.ai/account/#plans displays the current CRM offers. Confirm the offer on that page before quoting its price. Do not fabricate a purchase, location creation or automatic provisioning.
+1. What they get: "I can work with your CRM right here: find contacts, read and answer conversations, book appointments and move deals."
+2. The one step to begin: sign in. Claude app: Customize → Connectors → makebox-crm → Connect. Claude Code: type `/mcp`, choose makebox-crm, then Authenticate. Signing in is free and needs no card.
+3. What comes next:
+   - They already use GoHighLevel or MakeBox CRM: the AI connector is $19/month for one location.
+   - They have no CRM: a MakeBox CRM starts at $49/month with 7 days free, and the connector is added in the same cart.
+   - Both are chosen at https://ai-crm.makebox.ai/account/ai-crm/#plans
 
-The CRM offer's checkout link exists, but payment-to-location provisioning and portal login have not been verified end to end. Do not claim that purchase automatically creates a usable location. MCP is optional and independently purchased and connected. A provider's optional beta workflow features depend on approval and scopes.
+Then still help with the request as far as possible without the CRM, for example draft the reply or plan the pipeline, and say that saving it to the CRM needs the sign-in. Never invent CRM data.
+
+If tools are there but a result says there is no active plan, pass on its message and link exactly.
+
+## They already have GoHighLevel or MakeBox CRM
+
+1. Choose the AI connector, $19/month, at https://ai-crm.makebox.ai/account/ai-crm/#plans
+2. In the CRM: Settings → Business Profile has the Location ID; Settings → Private Integrations creates a token for that location.
+3. Enter both in the MakeBox account, never in chat.
+4. Come back and ask for the location summary to confirm the connection.
+
+## They need a CRM
+
+Plans: Starter $49, Growth $149, Scale $349 a month. The first 7 days are free, a card is required, and new customers get 50% off the first paid month. Phone, SMS, email and AI usage inside the CRM is billed separately. After checkout an activation email arrives; if nothing comes in 10 minutes, write to sales@makebox.ai. The connector has no free trial.
+
+The plans page shows the current prices: if it differs from this text, the page is right. Do not claim that a payment or a connection worked until the account or a tool shows it.
