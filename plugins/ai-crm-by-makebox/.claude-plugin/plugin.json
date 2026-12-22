@@ -1,6 +1,6 @@
 {
   "name": "ai-crm-by-makebox",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Your CRM inside Claude: find contacts, read and answer conversations, book appointments and move deals by asking. Works with GoHighLevel, or start a new MakeBox CRM with 7 days free.",
   "author": {
     "name": "MakeBox AI"

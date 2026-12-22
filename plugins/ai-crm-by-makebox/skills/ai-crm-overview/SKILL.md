@@ -10,8 +10,8 @@ Look for tools of the `makebox-crm` server. If there are none, the person has in
 1. What they get: "I can work with your CRM right here: find contacts, read and answer conversations, book appointments and move deals."
 2. The one step to begin: sign in. Claude app: Customize → Connectors → makebox-crm → Connect. Claude Code: type `/mcp`, choose makebox-crm, then Authenticate. Signing in is free and needs no card.
 3. What comes next:
-   - They already use GoHighLevel or MakeBox CRM: the AI connector is $19/month for one location.
-   - They have no CRM: a MakeBox CRM starts at $49/month with 7 days free, and the connector is added in the same cart.
+   - They already use GoHighLevel or MakeBox CRM: the AI connector is 19 USD/month for one location.
+   - They have no CRM: a MakeBox CRM starts at 49 USD/month with 7 days free, and the connector is added in the same cart.
    - Both are chosen at https://ai-crm.makebox.ai/account/ai-crm/#plans
 
 Then still help with the request as far as possible without the CRM, for example draft the reply or plan the pipeline, and say that saving it to the CRM needs the sign-in. Never invent CRM data.
